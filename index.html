@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M.I. Public School</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+    <div class="logo">M.I. Public School</div>
+
+    <div class="menu-icon" onclick="toggleMenu()">
+        ☰
+    </div>
+
+    <div class="menu" id="menu">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#director">Director</a>
+        <a href="#facilities">Facilities</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#admission">Admission</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+  </nav>
+  <section class="hero" id="home">
+    <img id="slider" src="school1.jpg" alt="School Banner">
+
+    <div class="overlay">
+        <h1>M.I. Public School</h1>
+        <p>CBSE Affiliated School</p>
+        <h3>Admissions Open 2026-27</h3>
+
+        <button onclick="applyNow()">Apply Now</button>
+    </div>
+</section>
+<section class="about" id="about">
+    <h2>About Our School</h2>
+    <p>
+        M.I. Public School is a CBSE Affiliated School dedicated to providing
+        quality education from Nursery to Class 9. We focus on academic
+        excellence, discipline, creativity, and overall personality development
+        of every student.
+    </p>
+
+    <div class="features">
+        <div class="box">
+            <h3>📚 Quality Education</h3>
+            <p>Experienced teachers with modern teaching methods.</p>
+        </div>
+
+        <div class="box">
+            <h3>🏫 Smart Classrooms</h3>
+            <p>Digital learning with a student-friendly environment.</p>
+        </div>
+
+        <div class="box">
+            <h3>⚽ Sports & Activities</h3>
+            <p>Regular sports, cultural events, and competitions.</p>
+        </div>
+    </div>
+</section>
+<section class="principal" id"=director">
+    <h2>Director Message</h2>
+
+    <img src="principal.jpg" alt="Principal">
+
+    <h3>Mr. Zakir Hussain</h3>
+
+    <p>
+        Welcome to M.I. Public School. Our mission is to provide quality
+        education with discipline, moral values, and modern learning methods.
+        We encourage every child to become confident, responsible, and successful
+        in life.
+    </p>
+</section>
+<section class="facilities" id="facilities">
+    <h2>Our Facilities</h2>
+
+    <div class="features">
+
+        <div class="box">
+            <h3>📚 Library</h3>
+            <p>Well-stocked library with educational books.</p>
+        </div>
+
+        <div class="box">
+            <h3>💻 Computer Lab</h3>
+            <p>Modern computers with practical learning.</p>
+        </div>
+
+        <div class="box">
+            <h3>🧪 Science Lab</h3>
+            <p>Physics, Chemistry and Biology practical labs.</p>
+        </div>
+
+        <div class="box">
+            <h3>⚽ Sports</h3>
+            <p>Indoor and outdoor sports facilities.</p>
+        </div>
+
+    </div>
+</section>
+<section class="gallery" id="gallery">
+    <h2>School Gallery</h2>
+
+    <div class="gallery-box">
+
+        <img src="gallery1.png" alt="Gallery Image">
+        <img src="gallery2.png" alt="Gallery Image">
+        <img src="gallery3.png" alt="Gallery Image">
+        <img src="gallery4.png" alt="Gallery Image">
+
+    </div>
+</section>
+<section class="admission" id="admission">
+    <h2>Admission Enquiry</h2>
+
+    <form>
+        <input type="text" placeholder="Student Name"><br><br>
+
+        <input type="text" placeholder="Parent Name"><br><br>
+
+        <input type="tel" placeholder="Mobile Number"><br><br>
+
+        <input type="email" placeholder="Email"><br><br>
+
+        <textarea placeholder="Message"></textarea><br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+</section>
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+
+    <p><strong>🏫 M.I. Public School</strong></p>
+
+    <p>📍 Rampur Road, Sarsaul, Kanpur Nagar, Uttar Pradesh</p>
+
+    <p>📞+91  9838426186</p>
+
+    <p>📧 mohd9260@gmail.com</p>
+</section>
+<script src="script.js"></script>
+<a href="https://wa.me/ 9838426186" class="whatsapp" target="_blank">
+    💬
+</a>
+</body>
+</html>
